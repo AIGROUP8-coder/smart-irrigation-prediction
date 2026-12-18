@@ -51,3 +51,8 @@ A weighted six-condition score reproduces all 10,000 labels exactly (soil moistu
 rainfall < 300 mm: +2, stage Flowering/Vegetative: +2, temperature > 30 C: +1, wind > 10 km/h: +1,
 no mulching: +1; Low 0-3, Medium 4-6, High 7-9). The models therefore learn this rule; the scores do
 not prove real-world field performance.
+
+## Dataset source
+
+Miah, A., "Irrigation Water Requirement Prediction Dataset", Kaggle,
+https://www.kaggle.com/datasets/miadul/irrigation-water-requirement-prediction-dataset
