@@ -1,0 +1,99 @@
+=== All 19 features | Decision Tree (tuned) ===
+              precision    recall  f1-score   support
+
+         Low      0.999     0.998     0.999      1173
+      Medium      0.992     0.999     0.995       760
+        High      1.000     0.940     0.969        67
+
+    accuracy                          0.997      2000
+   macro avg      0.997     0.979     0.988      2000
+weighted avg      0.997     0.997     0.996      2000
+
+=== All 19 features | Random Forest (tuned) ===
+              precision    recall  f1-score   support
+
+         Low      0.997     0.997     0.997      1173
+      Medium      0.990     0.993     0.991       760
+        High      0.984     0.925     0.954        67
+
+    accuracy                          0.994      2000
+   macro avg      0.990     0.972     0.981      2000
+weighted avg      0.993     0.994     0.993      2000
+
+=== All 19 features | SVM (tuned) ===
+              precision    recall  f1-score   support
+
+         Low      0.939     0.879     0.908      1173
+      Medium      0.795     0.870     0.831       760
+        High      0.549     0.582     0.565        67
+
+    accuracy                          0.866      2000
+   macro avg      0.761     0.777     0.768      2000
+weighted avg      0.871     0.866     0.867      2000
+
+=== 6 rule-relevant features | Decision Tree (tuned) ===
+              precision    recall  f1-score   support
+
+         Low      0.999     0.998     0.999      1173
+      Medium      0.996     0.999     0.997       760
+        High      1.000     0.985     0.992        67
+
+    accuracy                          0.998      2000
+   macro avg      0.998     0.994     0.996      2000
+weighted avg      0.998     0.998     0.998      2000
+
+=== 6 rule-relevant features | Random Forest (tuned) ===
+              precision    recall  f1-score   support
+
+         Low      1.000     0.998     0.999      1173
+      Medium      0.992     1.000     0.996       760
+        High      1.000     0.940     0.969        67
+
+    accuracy                          0.997      2000
+   macro avg      0.997     0.980     0.988      2000
+weighted avg      0.997     0.997     0.997      2000
+
+=== 6 rule-relevant features | SVM (tuned) ===
+              precision    recall  f1-score   support
+
+         Low      0.983     0.961     0.972      1173
+      Medium      0.925     0.962     0.943       760
+        High      0.857     0.806     0.831        67
+
+    accuracy                          0.956      2000
+   macro avg      0.922     0.910     0.915      2000
+weighted avg      0.957     0.956     0.956      2000
+
+=== 4 weather/soil features | Decision Tree (tuned) ===
+              precision    recall  f1-score   support
+
+         Low      0.842     0.729     0.782      1173
+      Medium      0.593     0.618     0.606       760
+        High      0.326     0.940     0.485        67
+
+    accuracy                          0.694      2000
+   macro avg      0.587     0.763     0.624      2000
+weighted avg      0.730     0.694     0.705      2000
+
+=== 4 weather/soil features | Random Forest (tuned) ===
+              precision    recall  f1-score   support
+
+         Low      0.823     0.760     0.790      1173
+      Medium      0.611     0.604     0.608       760
+        High      0.339     0.836     0.483        67
+
+    accuracy                          0.704      2000
+   macro avg      0.591     0.733     0.627      2000
+weighted avg      0.726     0.704     0.711      2000
+
+=== 4 weather/soil features | SVM (tuned) ===
+              precision    recall  f1-score   support
+
+         Low      0.835     0.708     0.767      1173
+      Medium      0.573     0.595     0.584       760
+        High      0.278     0.896     0.424        67
+
+    accuracy                          0.671      2000
+   macro avg      0.562     0.733     0.591      2000
+weighted avg      0.717     0.671     0.686      2000
+

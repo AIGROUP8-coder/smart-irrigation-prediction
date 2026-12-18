@@ -1,0 +1,33 @@
+{
+ "rows": 10000,
+ "cols": 20,
+ "missing": 0,
+ "duplicates": 0,
+ "class_counts": {
+  "Low": 5864,
+  "Medium": 3800,
+  "High": 336
+ },
+ "rule_accuracy": 1.0,
+ "rule_weights": {
+  "Soil_Moisture < 25": 2,
+  "Rainfall < 300 mm": 2,
+  "Temperature > 30 C": 1,
+  "Wind > 10 km/h": 1,
+  "Stage Flowering/Vegetative": 2,
+  "No mulching": 1
+ },
+ "best_model_all_features": "Decision Tree",
+ "feature_importance_top": {
+  "Soil_Moisture": 0.3409,
+  "Crop_Growth_Stage": 0.328,
+  "Rainfall_mm": 0.2527,
+  "Temperature_C": 0.2047,
+  "Mulching_Used": 0.1902,
+  "Wind_Speed_kmh": 0.1853,
+  "Organic_Carbon": 0.0029,
+  "Soil_pH": 0.0
+ },
+ "n_train": 8000,
+ "n_test": 2000
+}
